@@ -1,0 +1,6 @@
+.env
+.claude/
+.codemie/
+API_REFERENCE.md
+__pycache__/
+*.pyc
